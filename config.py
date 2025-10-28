@@ -1,0 +1,12 @@
+# Dungeon settings
+DUNGEON_WIDTH = 280
+DUNGEON_HEIGHT = 64
+ROOM_DENSITY = 0.75
+
+# Player settings
+KNIGHT_HEALTH = 100
+RANGER_HEALTH = 80
+
+# NPC settings
+NUM_NPCS = 16
+DEFAULT_NPC_HEALTH = 30
